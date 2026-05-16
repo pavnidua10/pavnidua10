@@ -65,7 +65,7 @@
 
 ---
 
-#### 🏫 [CampusLoop](https://github.com/pavnidua10) — Student Social & Mentorship Platform
+#### 🏫 [CampusLoop](https://campusloop-project.onrender.com) — Student Social & Mentorship Platform
 
 > A full-stack platform connecting students with alumni, seniors & peers through real-time chat, mentorship rooms, and shared academic resources.
 
@@ -78,7 +78,7 @@
 
 ---
 
-#### 📰 [DailyThread](https://github.com/pavnidua10) — News & Community Platform
+#### 📰 [DailyThread](https://dailythread-project-1.onrender.com) — News & Community Platform
 
 > A credibility-first news platform with AI-powered debate moderation, NLP sentiment analysis, and tiered trust scoring.
 
@@ -91,7 +91,7 @@
 
 ---
 
-#### 🔥 [FireShield AI](https://github.com/pavnidua10) — Forest Fire Risk Prediction
+#### 🔥 [FireShield AI](https://fireshield-ai.onrender.com) — Forest Fire Risk Prediction
 
 > An AI-powered web app that predicts global forest fire risk in real time using live environmental data and an interactive GIS map.
 
@@ -100,6 +100,19 @@
 - 🗺️ Interactive **GIS map interface** with Leaflet.js + OpenStreetMap
 
 `Python` `Flask` `XGBoost` `Scikit-learn` `Open-Meteo API` `Leaflet.js`
+
+
+
+#### 🔍 [DataLens Financial](https://github.com/pavnidua10) — ML Dataset Quality Analyzer
+
+> A rule-based ML readiness analyzer for financial time-series data — no AI APIs, zero latency, fully deterministic.
+
+- 🧠 Detects **look-ahead bias**, unsorted timestamps & data leakage — the #1 cause of models that pass backtesting but fail in production
+- 📉 **ADF stationarity tests** with column-aware fix recommendations (log-diff for prices, pct_change for volume)
+- 🔀 **Regime shift detection** using rolling volatility analysis — flags structural breaks like COVID-era spikes
+- 📊 Composite **ML Readiness Score (0–100)** across 10 dimensions with a fully auditable rule-based explanation engine
+
+`React` `Vite` `Node.js` `FastAPI` `Python` `scikit-learn` `statsmodels` `pandas`
 
 ---
 
