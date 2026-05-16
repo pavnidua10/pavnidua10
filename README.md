@@ -103,7 +103,7 @@
 
 
 
-#### 🔍 [DataLens Financial](https://github.com/pavnidua10) — ML Dataset Quality Analyzer
+#### 🔍 [DataLens Financial](https://datalens-frontend-v555.onrender.com) — ML Dataset Quality Analyzer
 
 > A rule-based ML readiness analyzer for financial time-series data — no AI APIs, zero latency, fully deterministic.
 
@@ -128,19 +128,6 @@ Built **Linkup** — an AI-powered networking platform for founders, investors &
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Pavni's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pavnidua10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavnidua10&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pavnidua10&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 ### 🤝 Connect with Me
 
